@@ -9,9 +9,9 @@ if (form) form.addEventListener("submit", e => {
   const d = new FormData(form), out = form.querySelector("output");
   if (d.get("saida") <= d.get("chegada")) { out.textContent = "A data de saída precisa ser depois da chegada."; return; }
   const br = s => s.split("-").reverse().join("/");
-  const msg = `Olá! Quero consultar o ${d.get("quarto")} de ${br(d.get("chegada"))} a ${br(d.get("saida"))}, para ${d.get("pessoas")} pessoa(s).`;
+  const msg = `Olá! Quero consultar: ${d.get("quarto")}, de ${br(d.get("chegada"))} a ${br(d.get("saida"))}, para ${d.get("pessoas")} pessoa(s).`;
   if (WHATSAPP) location.href = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg)}`;
-  else out.textContent = "Site de demonstração, o WhatsApp do hotel ainda não foi cadastrado. Mensagem pronta: " + msg;
+  else out.textContent = "Ligue para (83) 3472-2387 e informe: " + msg;
 });
 
 const canvas = document.querySelector("canvas");
