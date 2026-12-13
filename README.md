@@ -1,0 +1,5 @@
+# Hotel da Serra
+
+Site estático. Abra `index.html` ou gere as páginas com `python3 build.py`.
+
+Antes de publicar: troque os dados de exemplo em `build.py` e coloque o número do WhatsApp em `main.js`.
